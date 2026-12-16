@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>НЕРВ — Новые и злые. Помощь студентам</title>
+  <meta name="description" content="НЕРВ — сервис помощи студентам. Разбираемся с учёбой, дедлайнами и задачами, которые не хочется откладывать. Новые и злые." />
+  <meta name="theme-color" content="#0A0A0A" />
+  <meta property="og:title" content="НЕРВ — Новые и злые." />
+  <meta property="og:description" content="Помогаем студентам разобраться с учёбой, дедлайнами и задачами." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- NAV -->
+    <header class="nav" id="nav">
+      <div class="nav-inner">
+        <a href="#hero" class="logo" aria-label="НЕРВ — на главную">
+          <span class="logo-mark">Н</span>
+          <span class="logo-text">НЕРВ</span>
+        </a>
+        <nav class="nav-links" id="navLinks">
+          <a href="#about">О нас</a>
+          <a href="#services">Услуги</a>
+          <a href="#process">Как работаем</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+        <a href="#form" class="btn btn-nav">ОСТАВИТЬ ЗАЯВКУ</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Меню">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="hero-grid"></div>
+        <div class="hero-noise"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge reveal">РАБОЧЕЕ НАЗВАНИЕ · 2025</div>
+        <h1 class="hero-title">
+          <span class="line reveal delay-1">НОВЫЕ</span>
+          <span class="line reveal delay-2"><span class="accent">И</span> ЗЛЫЕ.</span>
+        </h1>
+        <p class="hero-sub reveal delay-3">
+          Помогаем студентам разобраться с учёбой, дедлайнами и задачами, которые не хочется откладывать ещё на одну бессонную ночь.
+        </p>
+        <div class="hero-cta reveal delay-4">
+          <a href="#form" class="btn btn-primary">
+            <span>ОСТАВИТЬ ЗАЯВКУ</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#services" class="btn btn-ghost">Смотреть услуги</a>
+        </div>
+      </div>
+      <div class="hero-stickers" aria-hidden="true">
+        <div class="sticker sticker-1">DEADLINE<br/>KILLER</div>
+        <div class="sticker sticker-2">★</div>
+        <div class="sticker sticker-3">NO SLEEP</div>
+        <div class="sticker sticker-4">⚡</div>
+      </div>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>НОВЫЕ И ЗЛЫЕ · НОВЫЕ И ЗЛЫЕ · НОВЫЕ И ЗЛЫЕ · НОВЫЕ И ЗЛЫЕ · НОВЫЕ И ЗЛЫЕ · НОВЫЕ И ЗЛЫЕ · </span>
+          <span>НОВЫЕ И ЗЛЫЕ · НОВЫЕ И ЗЛЫЕ · НОВЫЕ И ЗЛЫЕ · НОВЫЕ И ЗЛЫЕ · НОВЫЕ И ЗЛЫЕ · НОВЫЕ И ЗЛЫЕ · </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag reveal">01</span>
+          <h2 class="section-title reveal">КТО МЫ ТАКИЕ?</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p class="lead">Мы — небольшая команда, которая делает студенческую жизнь чуть менее адской.</p>
+            <p>Не обещаем «сделаем всё за вас и вы ничего не узнаете». Обещаем разобраться, объяснить, помочь закрыть хвосты и не сгореть в сессию.</p>
+            <p>Прямо, без воды и пафоса. Если задача реальна — берём. Если нет — скажем.</p>
+          </div>
+          <div class="about-cards">
+            <div class="about-card reveal delay-1">
+              <span class="about-num">01</span>
+              <h3>Без воды</h3>
+              <p>Говорим как есть. Никаких «индивидуальный подход» на пустом месте.</p>
+            </div>
+            <div class="about-card reveal delay-2">
+              <span class="about-num">02</span>
+              <h3>Сроки — святое</h3>
+              <p>Если взяли — сдаём вовремя. Или предупреждаем заранее.</p>
+            </div>
+            <div class="about-card reveal delay-3">
+              <span class="about-num">03</span>
+              <h3>Честный прайс</h3>
+              <p>Цена зависит от объёма и срочности. Без скрытых доплат.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag reveal">02</span>
+          <h2 class="section-title reveal">ЧТО МОЖЕМ?</h2>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal" data-service="kursovaya">
+            <div class="service-top">
+              <span class="service-tag">ПОПУЛЯРНО</span>
+              <h3 class="service-title">Курсовые и рефераты</h3>
+            </div>
+            <p class="service-desc">От структуры до финальной сдачи. С источниками и нормальным оформлением.</p>
+            <div class="service-meta">
+              <span class="service-price">от 3 500 ₽</span>
+              <span class="service-note">срок от 5 дней</span>
+            </div>
+            <button class="btn btn-service" data-service-name="Курсовые и рефераты">Заказать</button>
+          </article>
+
+          <article class="service-card reveal delay-1" data-service="diplom">
+            <div class="service-top">
+              <span class="service-tag">СЛОЖНОЕ</span>
+              <h3 class="service-title">Дипломные работы</h3>
+            </div>
+            <p class="service-desc">Полный цикл: план, главы, выводы, оформление. Можно по частям.</p>
+            <div class="service-meta">
+              <span class="service-price">от 12 000 ₽</span>
+              <span class="service-note">срок от 14 дней</span>
+            </div>
+            <button class="btn btn-service" data-service-name="Дипломные работы">Заказать</button>
+          </article>
+
+          <article class="service-card reveal delay-2" data-service="control">
+            <div class="service-top">
+              <span class="service-tag">БЫСТРО</span>
+              <h3 class="service-title">Контрольные и тесты</h3>
+            </div>
+            <p class="service-desc">Закрываем текучку. Решения с пояснениями, чтобы вы могли защитить.</p>
+            <div class="service-meta">
+              <span class="service-price">от 1 200 ₽</span>
+              <span class="service-note">срок от 1 дня</span>
+            </div>
+            <button class="btn btn-service" data-service-name="Контрольные и тесты">Заказать</button>
+          </article>
+
+          <article class="service-card reveal delay-3" data-service="presentation">
+            <div class="service-top">
+              <span class="service-tag">ВИЗУАЛ</span>
+              <h3 class="service-title">Презентации и доклады</h3>
+            </div>
+            <p class="service-desc">Структура, слайды, текст выступления. Без «десять строк на слайд».</p>
+            <div class="service-meta">
+              <span class="service-price">от 2 000 ₽</span>
+              <span class="service-note">срок от 2 дней</span>
+            </div>
+            <button class="btn btn-service" data-service-name="Презентации и доклады">Заказать</button>
+          </article>
+
+          <article class="service-card reveal delay-1" data-service="consult">
+            <div class="service-top">
+              <span class="service-tag">ПОМОЩЬ</span>
+              <h3 class="service-title">Консультации и правки</h3>
+            </div>
+            <p class="service-desc">Разбор вашей работы, правки, подготовка к защите. Точечная помощь.</p>
+            <div class="service-meta">
+              <span class="service-price">от 800 ₽/час</span>
+              <span class="service-note">по договорённости</span>
+            </div>
+            <button class="btn btn-service" data-service-name="Консультации и правки">Заказать</button>
+          </article>
+
+          <article class="service-card service-card-cta reveal delay-2">
+            <div class="service-cta-content">
+              <h3>Нужно что-то другое?</h3>
+              <p>Напишите — обсудим. Не всё можно вписать в карточки.</p>
+              <a href="#form" class="btn btn-primary">Описать задачу</a>
+            </div>
+          </article>
+        </div>
+        <p class="services-note reveal">* Цены демонстрационные. Финальная стоимость зависит от объёма, сложности и сроков.</p>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section process" id="process">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag reveal">03</span>
+          <h2 class="section-title reveal">ВСЁ ПРОСТО</h2>
+        </div>
+        <div class="process-track">
+          <div class="process-step reveal">
+            <div class="process-num">01</div>
+            <h3>Оставляешь заявку</h3>
+            <p>Форма ниже или Telegram. Чем подробнее опишешь задачу — тем точнее оценка.</p>
+          </div>
+          <div class="process-arrow" aria-hidden="true">→</div>
+          <div class="process-step reveal delay-1">
+            <div class="process-num">02</div>
+            <h3>Обсуждаем задачу</h3>
+            <p>Уточняем объём, сроки, формат. Сразу говорим, реально ли успеть.</p>
+          </div>
+          <div class="process-arrow" aria-hidden="true">→</div>
+          <div class="process-step reveal delay-2">
+            <div class="process-num">03</div>
+            <h3>Согласовываем цену</h3>
+            <p>Фиксируем стоимость и дедлайн. Никаких сюрпризов потом.</p>
+          </div>
+          <div class="process-arrow" aria-hidden="true">→</div>
+          <div class="process-step reveal delay-3">
+            <div class="process-num">04</div>
+            <h3>Делаем и сдаём</h3>
+            <p>Работаем. Передаём результат. При необходимости — правки.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag reveal">04</span>
+          <h2 class="section-title reveal">ЕСТЬ ВОПРОСЫ?</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item reveal">
+            <button class="faq-q" aria-expanded="false">
+              <span>Как оставить заявку?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Через форму на сайте или напрямую в Telegram. Укажите, что нужно, сроки и контакт — ответим в течение нескольких часов (обычно быстрее).</p>
+            </div>
+          </div>
+          <div class="faq-item reveal delay-1">
+            <button class="faq-q" aria-expanded="false">
+              <span>Как рассчитывается стоимость?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p>От объёма, сложности темы, наличия материалов и срочности. После короткого обсуждения называем конкретную цифру. Без «от и до» в финале.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal delay-2">
+            <button class="faq-q" aria-expanded="false">
+              <span>От чего зависят сроки?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p>От объёма работы и текущей загрузки. Срочные задачи возможны — скажите об этом сразу. Мы честно скажем, успеем или нет.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-q" aria-expanded="false">
+              <span>Можно ли заказать срочную работу?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Да. Срочность влияет на стоимость. Если дедлайн через 1–2 дня — пишите сразу, разберёмся.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal delay-1">
+            <button class="faq-q" aria-expanded="false">
+              <span>Как происходит оплата?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Обычно предоплата 50% + остаток после сдачи. Возможны другие варианты — обсуждаем индивидуально. Реквизиты и способ оплаты согласуем в переписке.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal delay-2">
+            <button class="faq-q" aria-expanded="false">
+              <span>Как связаться с командой?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Telegram — основной канал. Также можно написать на почту. Контакты — внизу страницы и в блоке «Мы на связи».</p>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-q" aria-expanded="false">
+              <span>Можно ли внести корректировки?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Да. В рамках согласованного ТЗ правки входят. Если объём сильно меняется — обсуждаем отдельно.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORM -->
+    <section class="section form-section" id="form">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag reveal">05</span>
+          <h2 class="section-title reveal">НУ ЧТО, ПОГНАЛИ?</h2>
+        </div>
+        <div class="form-wrap reveal">
+          <form id="orderForm" class="order-form" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="name">Имя *</label>
+                <input type="text" id="name" name="name" required placeholder="Как к вам обращаться" autocomplete="name" />
+                <span class="error-msg" data-for="name"></span>
+              </div>
+              <div class="form-group">
+                <label for="contact">Контакт *</label>
+                <input type="text" id="contact" name="contact" required placeholder="Telegram @username или телефон" autocomplete="tel" />
+                <span class="error-msg" data-for="contact"></span>
+              </div>
+              <div class="form-group form-group-full">
+                <label for="service">Интересующая услуга</label>
+                <select id="service" name="service">
+                  <option value="">Выберите или опишите ниже</option>
+                  <option value="Курсовые и рефераты">Курсовые и рефераты</option>
+                  <option value="Дипломные работы">Дипломные работы</option>
+                  <option value="Контрольные и тесты">Контрольные и тесты</option>
+                  <option value="Презентации и доклады">Презентации и доклады</option>
+                  <option value="Консультации и правки">Консультации и правки</option>
+                  <option value="Другое">Другое</option>
+                </select>
+              </div>
+              <div class="form-group form-group-full">
+                <label for="task">Описание задачи *</label>
+                <textarea id="task" name="task" required rows="4" placeholder="Что нужно сделать, предмет, объём, важные детали..."></textarea>
+                <span class="error-msg" data-for="task"></span>
+              </div>
+              <div class="form-group">
+                <label for="deadline">Желаемый срок</label>
+                <input type="text" id="deadline" name="deadline" placeholder="Например: до 25 числа" />
+              </div>
+              <div class="form-group form-group-honeypot" aria-hidden="true">
+                <label for="website">Website</label>
+                <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+              </div>
+            </div>
+            <div class="form-footer">
+              <p class="form-note">Нажимая кнопку, вы соглашаетесь на обработку данных для связи по заявке.</p>
+              <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                <span class="btn-text">ОТПРАВИТЬ ЗАЯВКУ</span>
+                <span class="btn-loading" hidden>Отправляем...</span>
+              </button>
+            </div>
+            <div class="form-success" id="formSuccess" hidden>
+              <div class="success-icon">✓</div>
+              <h3>Заявка ушла</h3>
+              <p>Скоро напишем. Если очень срочно — дублируйте в Telegram.</p>
+            </div>
+            <div class="form-error-global" id="formError" hidden>
+              <p>Что-то пошло не так. Напишите нам напрямую в Telegram.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section class="section contacts" id="contacts">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag reveal">06</span>
+          <h2 class="section-title reveal">МЫ НА СВЯЗИ</h2>
+        </div>
+        <div class="contacts-grid">
+          <a href="https://t.me/nerv_help" class="contact-card reveal" target="_blank" rel="noopener">
+            <span class="contact-label">TELEGRAM</span>
+            <span class="contact-value">@nerv_help</span>
+            <span class="contact-action">Написать →</span>
+          </a>
+          <a href="mailto:hello@nerv.help" class="contact-card reveal delay-1">
+            <span class="contact-label">EMAIL</span>
+            <span class="contact-value">hello@nerv.help</span>
+            <span class="contact-action">Написать →</span>
+          </a>
+          <div class="contact-card contact-card-static reveal delay-2">
+            <span class="contact-label">ОТВЕТ</span>
+            <span class="contact-value">обычно за пару часов</span>
+            <span class="contact-action">в рабочее время</span>
+          </div>
+        </div>
+        <div class="contacts-cta reveal">
+          <a href="https://t.me/nerv_help" class="btn btn-primary" target="_blank" rel="noopener">НАПИСАТЬ В TELEGRAM</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a href="#hero" class="logo">
+              <span class="logo-mark">Н</span>
+              <span class="logo-text">НЕРВ</span>
+            </a>
+            <p class="footer-slogan">Новые и злые.</p>
+          </div>
+          <nav class="footer-nav">
+            <a href="#about">О нас</a>
+            <a href="#services">Услуги</a>
+            <a href="#process">Как работаем</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contacts">Контакты</a>
+          </nav>
+          <div class="footer-contacts">
+            <a href="https://t.me/nerv_help" target="_blank" rel="noopener">Telegram</a>
+            <a href="mailto:hello@nerv.help">hello@nerv.help</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© <span id="year"></span> НЕРВ. Все права защищены.</p>
+          <p class="footer-note">Название рабочее. Сайт — демонстрация.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
