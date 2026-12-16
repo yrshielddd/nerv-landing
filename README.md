@@ -1,27 +1,21 @@
-# НЕРВ — landing page
+# NERV — editorial underground landing
 
-Статический одностраничный сайт на HTML, CSS и Vanilla JavaScript. Сборка не требуется.
+Static one-page website. No build step or database required.
 
-## Файлы
-- `index.html` — структура и тексты страницы.
-- `styles.css` — адаптивный дизайн.
-- `script.js` — меню, анимации, выбор услуги и обработка формы.
+## Files
+- index.html — page content and semantic structure
+- styles.css — visual system, responsive layout, textures and motion
+- script.js — navigation, scroll progress, cursor, parallax, reveal animations and form handling
 
-## Важно перед публикацией
-1. Заполнить подтверждённый прайс в блоке «Прайс».
-2. Добавить реальные Telegram/email контакты.
-3. Подключить форму: указать URL Formspree/другого form endpoint в `FORM_ENDPOINT` в `script.js`, либо подключить backend. Сейчас endpoint пустой, поэтому форма намеренно НЕ имитирует успешную отправку.
-4. Добавить страницу/текст политики обработки персональных данных и ссылку на неё рядом с согласием.
-5. Проверить тексты услуг, цены, сроки и условия оплаты. На странице нет выдуманных тарифов и контактов.
+## Before publishing
+1. Confirm service descriptions and replace provisional price labels with the approved price list.
+2. Add real contact details.
+3. Connect the request form by setting FORM_ENDPOINT in script.js to a real form endpoint, or implement a secure backend. The form intentionally does not fake successful delivery.
+4. Add a privacy policy and link it from the consent text.
+5. Test mobile layout and form delivery.
 
-## Нужна ли база данных?
-Для простого лендинга с формой база данных не обязательна. Сервис форм может доставлять заявки на почту. Если нужен личный кабинет, история заявок, статусы и админ-панель, тогда подключается backend/БД (например, Supabase). Секретные ключи нельзя помещать в публичный JavaScript.
+## Database
+A static landing page does not need a database. A form provider can deliver requests to email. Add Supabase/backend only if you need an admin panel, customer records, statuses or other persistent workflows.
 
-## Локальный запуск
-Откройте `index.html` или запустите:
-```bash
-python -m http.server 8000
-```
-
-## Cloudflare Pages
-Подключите репозиторий `yrshielddd/nerv-landing`; build command оставить пустой, build output directory — `/`.
+## Local preview
+Open index.html or run `python -m http.server 8000`.
